@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#172f35" />
+    <meta
+      name="description"
+      content="How to report an emergency and the report form (not connected to responders)."
+    />
+    <title>Report an Emergency | Asuncion Safety Hub</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span
+          ><strong>Emergency?</strong> Call <a href="tel:911">911</a> in the
+          Philippines.</span
+        >
+        <span>Stay calm · Stay informed · Be prepared</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-top">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Local Disaster Preparedness home"
+        >
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M12 21s-7-4.4-7-10.4A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7 3.6C19 16.6 12 21 12 21Z"
+              />
+              <path d="M12 7v8m-4-4h8" />
+            </svg>
+          </span>
+          <span class="brand-name"
+            >Asuncion Safety Hub<small
+              >Preparedness &amp; emergency information</small
+            ></span
+          >
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          aria-label="Open navigation"
+        >
+          <span aria-hidden="true"></span><span aria-hidden="true"></span
+          ><span aria-hidden="true"></span>
+        </button>
+        <a class="emergency-button" href="tel:911"
+          ><span aria-hidden="true">☎</span> Call 911</a
+        >
+      </div>
+      <nav
+        class="container main-nav"
+        id="main-navigation"
+        aria-label="Main navigation"
+      >
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="disaster.html">Disaster Information</a>
+        <a href="hotlines.html">Emergency Hotlines</a>
+        <a href="evacuation.html">Evacuation Centers and Maps</a>
+        <a href="preparedness.html">Emergency Preparedness Guide</a>
+        <a href="safety.html">Safety Tips</a>
+        <a href="report.html" class="active">Report an Emergency</a>
+        <a href="faqs.html">Frequently Asked Questions (FAQs)</a>
+        <a href="community.html">Community Awareness</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section
+        class="page"
+        id="report-emergency"
+        aria-labelledby="report-title"
+      >
+        <div class="page-heading container">
+          <span class="eyebrow">Get help through official channels</span>
+          <h1 id="report-title">Report an emergency</h1>
+          <p class="lede">
+            For immediate danger, call 911. This website is not monitored by
+            responders and cannot dispatch help.
+          </p>
+        </div>
+        <section class="section surface-section">
+          <div class="container two-column">
+            <div>
+              <div class="notice">
+                <strong>Do not use this form for an active emergency.</strong>
+                No reporting service is connected to this site, and information
+                entered here will not be sent to responders. Call
+                <a href="tel:911">911</a> for urgent help.
+              </div>
+              <article class="info-card">
+                <h2>When you call 911</h2>
+                <ul>
+                  <li>Say what happened and where help is needed.</li>
+                  <li>
+                    Give landmarks or access instructions if you know them.
+                  </li>
+                  <li>
+                    Share immediate hazards and the number of people needing
+                    help.
+                  </li>
+                  <li>
+                    Stay on the line and follow the call-taker's instructions.
+                  </li>
+                </ul>
+              </article>
+            </div>
+            <form class="form-card" id="emergency-report-form">
+              <h2>Emergency report form</h2>
+              <p class="fine-print">
+                Required fields are checked in your browser. This site does not
+                send or store reports, and submitting this form will not notify
+                responders. For an active emergency, call
+                <a href="tel:911">911</a>.
+              </p>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="report-type"
+                    >Type of emergency
+                    <span class="required-indicator">(required)</span></label
+                  >
+                  <select id="report-type" name="type" required>
+                    <option value="" selected disabled>
+                      Select an emergency type
+                    </option>
+                    <option>Flood</option>
+                    <option>Typhoon</option>
+                    <option>Earthquake</option>
+                    <option>Fire</option>
+                    <option>Landslide</option>
+                    <option>Road Accident</option>
+                    <option>Medical Emergency</option>
+                    <option>Missing Person</option>
+                    <option>Other Emergency</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="report-location"
+                    >Incident location
+                    <span class="required-indicator">(required)</span></label
+                  >
+                  <input
+                    id="report-location"
+                    name="location"
+                    type="text"
+                    placeholder="Enter barangay, street, purok, or specific location."
+                    autocomplete="street-address"
+                    required
+                  />
+                </div>
+                <div class="field full">
+                  <label for="report-description"
+                    >Description of incident
+                    <span class="required-indicator">(required)</span></label
+                  >
+                  <textarea
+                    id="report-description"
+                    name="description"
+                    rows="6"
+                    placeholder="Describe the emergency and the assistance needed."
+                    required
+                  ></textarea>
+                </div>
+                <div class="field full">
+                  <label for="report-contact"
+                    >Contact information
+                    <span class="required-indicator">(required)</span></label
+                  >
+                  <input
+                    id="report-contact"
+                    name="contact"
+                    type="tel"
+                    placeholder="Enter your active contact number."
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+              </div>
+              <button class="submit-button" type="submit">Submit report</button>
+              <p
+                class="form-submit-status"
+                id="report-submit-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+            <script>
+              document
+                .getElementById("emergency-report-form")
+                .addEventListener("submit", function (event) {
+                  event.preventDefault();
+                  document.getElementById("report-submit-status").textContent =
+                    "Your required fields are complete, but this website did not send your report. Call 911 for immediate help.";
+                });
+            </script>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-brand">Asuncion Safety Hub</div>
+          <p>Local Disaster Preparedness &amp; Emergency Information Website</p>
+        </div>
+        <p class="footer-note">
+          Preparedness information only—not an emergency dispatch service. For
+          immediate danger in the Philippines, call 911. Verify local contacts,
+          evacuation sites, and advisories with official sources.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const navigationToggle = document.querySelector(".nav-toggle");
+      const mainNavigation = document.getElementById("main-navigation");
+
+      function closeNavigation() {
+        mainNavigation.classList.remove("is-open");
+        navigationToggle.setAttribute("aria-expanded", "false");
+        navigationToggle.setAttribute("aria-label", "Open navigation");
+      }
+
+      navigationToggle.addEventListener("click", () => {
+        const isOpen =
+          navigationToggle.getAttribute("aria-expanded") === "true";
+        mainNavigation.classList.toggle("is-open", !isOpen);
+        navigationToggle.setAttribute("aria-expanded", String(!isOpen));
+        navigationToggle.setAttribute(
+          "aria-label",
+          isOpen ? "Open navigation" : "Close navigation",
+        );
+      });
+
+      mainNavigation.addEventListener("click", (event) => {
+        if (event.target.closest("a")) closeNavigation();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (
+          event.key === "Escape" &&
+          navigationToggle.getAttribute("aria-expanded") === "true"
+        ) {
+          closeNavigation();
+          navigationToggle.focus();
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.matchMedia("(min-width: 701px)").matches) closeNavigation();
+      });
+
+      document.documentElement.classList.add("menu-collapsible");
+
+      const reportForm = document.getElementById("emergency-report-form");
+      if (reportForm) {
+        reportForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          document.getElementById("report-submit-status").textContent =
+            "Your required fields are complete, but this website did not send your report. Call 911 for immediate help.";
+        });
+      }
+    </script>
+  </body>
+</html>
